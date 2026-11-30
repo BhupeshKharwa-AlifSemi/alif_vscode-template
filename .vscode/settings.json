@@ -13,6 +13,7 @@
     "memory-inspector.groupings.MAUsPerGroup": 4,
     "memory-inspector.scrollingBehavior": "Auto-Append",
     "clangd.arguments": [
-        "--compile-commands-dir=c:\\Alif\\dev\\alif_vscode-template-ws-dr\\out\\blinky\\DevKit-E8-HE\\debug"
+        "--compile-commands-dir=${workspaceFolder}/out/blinky/DevKit-E8-HE/debug"
     ],
+    "cfs.configureWorkspace": "Never",
 }
